@@ -42,7 +42,7 @@ for n in range(rows):
 ```
 
 ## Sample Output
-'''
+'''python
 Enter the number of rows: 5
     1
    1 1
